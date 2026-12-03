@@ -56,6 +56,15 @@ title: 2026 International Human Resource Management
   <div class="course-arrow">→</div>
 </a>
 
+<a class="course-item" href="week13.html">
+  <div class="course-week">W13</div>
+  <div class="course-item-main">
+    <div class="course-type">Course Reading &amp; Case Discussion</div>
+    <div class="course-item-title">Fairness, Rights, and Employment Relations</div>
+  </div>
+  <div class="course-arrow">→</div>
+</a>
+
 </div>
 
 </div>

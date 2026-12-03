@@ -679,3 +679,39 @@ ol li::marker {
     margin: 0 auto 28px;
   }
 }
+
+/* ---------- Week 13: concept notes, illustrations and discussion ---------- */
+.concept-note {
+  margin: 22px 0 26px;
+  padding: 18px 22px;
+  background: var(--soft-teal);
+  border-left: 3px solid var(--pale-teal);
+  border-radius: 0 10px 10px 0;
+}
+.concept-note-label {
+  margin-bottom: 10px;
+  color: var(--teal);
+  font: 700 12px/1.4 Arial, Helvetica, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.concept-note p, .w13-discussion p { margin: 0 0 12px; }
+.concept-note p { font-size: 16px; }
+.concept-note p:last-child, .w13-discussion p:last-child { margin-bottom: 0; }
+.concept-note-source, .concept-note-source p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.concept-note-source a { color: var(--teal); }
+.w13-illustration { margin: 26px auto; max-width: 680px; }
+.w13-illustration img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.w13-illustration figcaption { margin-top: 10px; text-align: center; font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.5; }
+.w13-discussion { margin: 24px 0; padding: 18px 22px; border: 1px solid var(--line); border-left: 3px solid var(--rust); border-radius: 0 10px 10px 0; background: rgba(255,255,255,.28); }
+.w13-discussion .concept-note-label { color: var(--rust); }
+.w13-case { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+.w13-case > .section-number { margin-top: 0; color: var(--rust); }
+@media (max-width: 780px) {
+  .concept-note, .w13-discussion { padding: 15px 16px; }
+  .w13-illustration figcaption { font-size: 14px; }
+}
