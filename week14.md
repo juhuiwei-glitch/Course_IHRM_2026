@@ -31,7 +31,7 @@ title: Week 14 — Thinking, Learning, and Working in the Age of AI
 
 <div class="content" markdown="1">
 
-*If you've found this page before class, here's a little preview of what we'll be discussing tomorrow. You don't need to prepare anything, but feel free to start thinking about these questions. :)*
+*If you're reading this before class, you might want to spend some time thinking about the following questions. This is entirely optional, but it might make tomorrow's discussions even more interesting. :)*
 
 <div class="section-number" id="thinking-about-empathy">01</div>
 
@@ -45,7 +45,7 @@ If empathy is an ability, how can we develop it?
 
 ## Learning with Generative AI {#genai-heading}
 
-**How can we learn with generative AI?**
+<strong style="color: var(--teal);">How can we learn with generative AI?</strong>
 
 In class, you will discuss this question with your group members. Each group will write its ideas on the whiteboard, and we will then discuss them together as a class.
 
@@ -59,7 +59,7 @@ The company sees its expansion into Taiwan not only as an opportunity to enter a
 
 Knowing that you are familiar with Taiwan and have knowledge of HRM and AI applications, the company has invited your team to serve as its consultants.
 
-**How do you envision the future of AI in HRM for this company?**
+<strong style="color: var(--rust);">How do you envision the future of AI in HRM for this company?</strong>
 
 (In class, each group will choose a restaurant concept from the home country of one of its members and develop its own consulting recommendations.)
 
