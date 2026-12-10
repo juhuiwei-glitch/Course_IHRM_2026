@@ -47,7 +47,7 @@ If empathy is an ability, how can we develop it?
 
 <strong style="color: var(--teal);">How can we learn with generative AI?</strong>
 
-In class, you will discuss this question with your group members. Each group will write its ideas on the whiteboard, and we will then discuss them together as a class.
+(In class, you will discuss this question with your group members. Each group will write its ideas on the whiteboard, and we will then discuss them together as a class.)
 
 <div class="section-number" id="cross-cultural-expansion">03</div>
 
